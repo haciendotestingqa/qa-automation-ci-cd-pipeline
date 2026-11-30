@@ -1,6 +1,6 @@
 # QA Automation & CI-CD Pipeline
 
-[![CI](https://github.com/haciendotestingqa/QA-Automation-CI-CD-Pipeline/actions/workflows/qa-lab.yml/badge.svg)](https://github.com/haciendotestingqa/QA-Automation-CI-CD-Pipeline/actions/workflows/qa-lab.yml)
+[![CI](https://github.com/haciendotestingqa/qa-automation-ci-cd-pipeline/actions/workflows/qa-lab.yml/badge.svg)](https://github.com/haciendotestingqa/qa-automation-ci-cd-pipeline/actions/workflows/qa-lab.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B-brightgreen)](https://nodejs.org/)
 [![Playwright](https://img.shields.io/badge/Playwright-E2E%2FAPI-2EAD33)](https://playwright.dev)
@@ -12,7 +12,7 @@ End-to-end lab that shows how a quality team can **automate tests, protect `main
 
 **Built by** [@haciendotestingqa](https://github.com/haciendotestingqa)
 
-**CI evidence:** [Actions](https://github.com/haciendotestingqa/QA-Automation-CI-CD-Pipeline/actions) · [example green run](https://github.com/haciendotestingqa/QA-Automation-CI-CD-Pipeline/actions/runs/44551781689)
+**CI evidence:** [Actions](https://github.com/haciendotestingqa/qa-automation-ci-cd-pipeline/actions) · [example green run](https://github.com/haciendotestingqa/qa-automation-ci-cd-pipeline/actions/runs/44551781689)
 
 ## Table of contents
 
@@ -67,7 +67,7 @@ Slack channel summary from **QA Lab CI**:
 
 ![Slack notifications from QA Lab CI](docs/images/slack-notify.png)
 
-Sticky **QA Lab summary** on Dependabot PR [#10](https://github.com/haciendotestingqa/QA-Automation-CI-CD-Pipeline/pull/10):
+Sticky **QA Lab summary** on Dependabot PR [#10](https://github.com/haciendotestingqa/qa-automation-ci-cd-pipeline/pull/10):
 
 ![Sticky QA Lab summary comment on a pull request](docs/images/pr-sticky-comment.png)
 
